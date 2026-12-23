@@ -10,8 +10,7 @@
     margin-block-end: 0.45em !important;
 }
 
-FOOTER BENOVA16
-FORMULARIO DE BUSQUEDA
+/* FOOTER BENOVA16 - FORMULARIO DE BUSQUEDA */
 /* ==========================================================================
    BARRA DE BÚSQUEDA CENTRADA Y REDONDEADA (ESTRUCTURA ANTIBLOQUEO)
    ========================================================================== */
@@ -34,13 +33,13 @@ form.search-form {
 form.search-form .search-input-group {
     display: flex !important;
     align-items: center !important;
-    width: 100% !important; /* ESTO FUERZA EL TAMAÑO CORRECTO AUNQUE EL TEMA OBLIGUE AL FORM A SER 100% */
+    width: 100% !important;
     max-width: 600px !important;
-    margin: 0 auto !important; /* Centra la barra dentro del formulario */
+    margin: 0 auto !important;
     background-color: #ffffff !important;
     border: 2px solid #e0e0e0 !important;
     border-radius: 30px !important;
-    padding: 4px 4px 4px 18px !important; /* Reducido de 6px a 4px */
+    padding: 4px 4px 4px 18px !important;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05) !important;
     transition: all 0.3s ease !important;
     box-sizing: border-box !important;
@@ -58,7 +57,7 @@ form.search-form .search-field {
     border: none !important;
     background: transparent !important;
     outline: none !important;
-    padding: 6px 0 !important; /* Reducido de 8px a 6px */
+    padding: 6px 0 !important;
     margin: 0 !important;
     font-size: 16px !important;
     color: #333333 !important;
@@ -79,8 +78,8 @@ form.search-form .search-submit {
     background: #000000 !important;
     border: none !important;
     border-radius: 50% !important;
-    width: 38px !important; /* Reducido de 42px a 38px */
-    height: 38px !important; /* Reducido de 42px a 38px */
+    width: 38px !important;
+    height: 38px !important;
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
@@ -101,8 +100,8 @@ form.search-form .search-submit svg {
     margin: 0 !important;
     padding: 0 !important;
 }
-/* AJUSTE RESPONSIVE BUSCADOR */
 
+/* AJUSTE RESPONSIVE BUSCADOR */
 form.search-form {
     width: 100% !important;
     max-width: 450px !important;
@@ -130,13 +129,10 @@ form.search-form .search-input-group {
     }
 }
 
-
-  */*========================================================== 
+/* ========================================================== 
    ADAPTA RGPD · BANNER COOKIES
-
    COOKIES · ESTILO ARTMEDITERRANEAN
    ========================================================== */
-
 #cookies-eu-banner {
     background:#000 !important;
     color:#fff !important;
@@ -184,14 +180,12 @@ body {
     overflow-x: hidden;
 }
 
-/* Modelo de caja */
 *,
 *:before,
 *:after {
     box-sizing: border-box;
 }
 
-/* Imágenes y multimedia */
 img,
 iframe,
 video {
@@ -203,7 +197,6 @@ video {
 /* ==========================================================
    ARTMEDITERRANEAN · TRADUCTOR LIGERO
    ========================================================== */
-
 .artmed-header-wrap {
     position: relative;
 }
@@ -228,9 +221,7 @@ video {
     background: rgba(255, 255, 255, 0.92);
 }
 
-/* Móvil */
 @media (max-width: 600px) {
-
     .artmed-traductor {
         top: 0 !important;
         left: 10px;
@@ -242,20 +233,9 @@ video {
     }
 }
 
-
 /* ==========================================================
    CONTENIDO EDITORIAL
    ========================================================== */
-
-.entry-content p,
-.wp-block-post-content p {
-    line-height: 1.8;
-    text-wrap: pretty;
-    hyphens: auto;
-    -webkit-hyphens: auto;
-    overflow-wrap: break-word;
-}
-
 .entry-content p,
 .wp-block-post-content p {
     line-height: 1.8;
@@ -273,7 +253,6 @@ video {
 /* ==========================================================
    5. MAPA RESPONSIVE
    ========================================================== */
-
 .mapa-container {
     width: 80%;
     margin: 30px auto;
@@ -304,7 +283,7 @@ video {
   font-size: 15px;
   font-weight: 500;
   text-decoration: none;
-  color: #444; /* Color unificado para todos los textos */
+  color: #444;
 }
 
 /* --- Toggle / Botón Menú --- */
@@ -442,215 +421,175 @@ video {
 }
 
 /* ENLACES TERRITORIALES INDEPENDIENTES */
-
-/* BARRA TERRITORIAL AMARILLA */
-
 .artmed-enlaces-territori {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 8px 26px;
-  width: fit-content;
-  max-width: 100%;
-  box-sizing: border-box;
-  background: hsla(47, 63%, 83%, 1);
-  padding: 12px 20px;
-  margin: 12px 0 25px;
-  border-radius: 12px !important;
+align-items: center;
+justify-content: flex-start;
+gap: 8px 26px;
+width: fit-content;
+max-width: 100%;
+box-sizing: border-box;
+background: hsla(47, 63%, 83%, 1);
+padding: 12px 20px;
+margin: 12px 0 25px;
+border-radius: 12px !important;
 }
-
 .artmed-enlaces-territori a {
-  color: #444;
-  font-size: 15px;
-  font-weight: 500;
-  text-decoration: none;
-  white-space: nowrap;
+color: #444;
+font-size: 15px;
+font-weight: 500;
+text-decoration: none;
+white-space: nowrap;
 }
-
 .artmed-enlaces-territori a:hover {
-  color: #4c8a91;
+color: #4c8a91;
 }
-
-/* MÓVIL */
-
 @media (max-width: 768px) {
-  .artmed-enlaces-territori {
-    width: 100%;
-    gap: 10px 16px;
-    padding: 12px 14px;
-  }
-
-  .artmed-enlaces-territori a {
-    font-size: 14px;
-    white-space: normal;
-  }
+.artmed-enlaces-territori {
+width: 100%;
+gap: 10px 16px;
+padding: 12px 14px;
 }
-
-
+.artmed-enlaces-territori a {
+font-size: 14px;
+white-space: normal;
+}
+}
 /* =======================================================
-   ARTMEDITERRANEAN · FOOTER
-   ========================================================== */
-
+ARTMEDITERRANEAN · FOOTER
+========================================================== */
 footer.artmed-footer,
 footer.wp-block-template-part {
-    width: 100%;
-    box-sizing: border-box;
-    padding: 40px 20px !important;
-    text-align: center;
-    font-family: sans-serif;
-    background: #000 !important;
-    color: #fff !important;
+width: 100%;
+box-sizing: border-box;
+padding: 40px 20px !important;
+text-align: center;
+font-family: sans-serif;
+background: #000 !important;
+color: #fff !important;
 }
-
-
 /* ==========================================================
-   ACCESIBILIDAD
-   ========================================================== */
-
+ACCESIBILIDAD
+========================================================== */
 .artmed-footer section {
-    margin-bottom: 35px;
+margin-bottom: 35px;
 }
-
 .artmed-footer section h2 {
-    margin: 0 0 20px;
-    padding: 0;
-    background: transparent !important;
-    color: #deca97 !important;
-    font-size: 13px !important;
-    font-weight: 700;
-    letter-spacing: 2px;
+margin: 0 0 20px;
+padding: 0;
+background: transparent !important;
+color: #deca97 !important;
+font-size: 13px !important;
+font-weight: 700;
+letter-spacing: 2px;
 }
-
 .artmed-accessibility-options {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    margin: 0;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 10px;
+margin: 0;
 }
-
 .artmed-accessibility-options button {
-    padding: 8px 14px;
-    border: 1px solid #dace9f;
-    border-radius: 3px;
-    background: #000;
-    color: #dace9f;
-    font: inherit;
-    font-size: 12px;
-    letter-spacing: .5px;
-    cursor: pointer;
+padding: 8px 14px;
+border: 1px solid #dace9f;
+border-radius: 3px;
+background: #000;
+color: #dace9f;
+font: inherit;
+font-size: 12px;
+letter-spacing: .5px;
+cursor: pointer;
 }
-
 .artmed-accessibility-options button:hover {
-    background: #dace9f;
-    color: #000;
+background: #dace9f;
+color: #000;
 }
-
-
 /* ==========================================================
-   ENLACES
-   ========================================================== */
-
+ENLACES
+========================================================== */
 .artmed-footer nav ul {
-    display: inline-block;
-    margin: 0 auto 25px;
-    padding: 0;
-    list-style: none;
-    text-align: left;
+display: inline-block;
+margin: 0 auto 25px;
+padding: 0;
+list-style: none;
+text-align: left;
 }
-
 .artmed-footer nav li {
-    margin-bottom: 12px;
-    font-size: 12px;
-    letter-spacing: 1px;
+margin-bottom: 12px;
+font-size: 12px;
+letter-spacing: 1px;
 }
-
 .artmed-footer nav a {
-    color: #dace9f !important;
-    text-decoration: none !important;
-    font-weight: 500;
+color: #dace9f !important;
+text-decoration: none !important;
+font-weight: 500;
 }
-
-
 /* ==========================================================
-   INFORMACIÓN FINAL
-   ========================================================== */
-
+INFORMACIÓN FINAL
+========================================================== */
 .artmed-footer p {
-    margin: 0 0 12px;
-    color: #fff !important;
-    font-size: 15px;
-    text-align: center;
+margin: 0 0 12px;
+color: #fff !important;
+font-size: 15px;
+text-align: center;
 }
-
 .artmed-footer p a {
-    color: #fff !important;
-    text-decoration: none;
-    font-weight: 700;
+color: #fff !important;
+text-decoration: none;
+font-weight: 700;
 }
-
 .artmed-footer p:last-child {
-    margin-bottom: 40px;
-    color: #ead76f !important;
-    font-size: 13px;
-    font-style: italic;
-
+margin-bottom: 40px;
+color: #ead76f !important;
+font-size: 13px;
+font-style: italic;
 }
 /* CRÉDITO BENOVA16 */
-
 footer.artmed-footer p.artmed-footer-credit {
-    display: block !important;
-    width: 100% !important;
-    box-sizing: border-box !important;
-    text-align: right !important;
-    color: #1A90D3 !important;
-    font-size: 9px !important;
-    font-style: italic !important;
-    font-weight: normal !important;
-    margin: 5px 0 0 !important;
-    padding: 0 !important;
+display: block !important;
+width: 100% !important;
+box-sizing: border-box !important;
+text-align: right !important;
+color: #1A90D3 !important;
+font-size: 9px !important;
+font-style: italic !important;
+font-weight: normal !important;
+margin: 5px 0 0 !important;
+padding: 0 !important;
 }
-
 footer.artmed-footer p.artmed-footer-credit a {
-    color: #1A90D3 !important;
-    font-size: 9px !important;
-    font-style: italic !important;
-    font-weight: normal !important;
-    text-decoration: none !important;
+color: #1A90D3 !important;
+font-size: 9px !important;
+font-style: italic !important;
+font-weight: normal !important;
+text-decoration: none !important;
 }
-
 footer.artmed-footer p.artmed-footer-credit a:hover {
-    text-decoration: underline !important;
+text-decoration: underline !important;
 }
-
 /* ==========================================================
-   TEXTO GRANDE
-   ========================================================== */
-
+TEXTO GRANDE
+========================================================== */
 body.large-text p,
 body.large-text a,
 body.large-text span,
 body.large-text li {
-    font-size: 120% !important;
+font-size: 120% !important;
 }
-
 body.large-text h1,
 body.large-text h2,
 body.large-text h3 {
-    font-size: 140% !important;
+font-size: 140% !important;
 }
-
-
 /* ==========================================================
-   ALTO CONTRASTE
-   ========================================================== */
-
+ALTO CONTRASTE
+========================================================== */
 body.high-contrast {
-    background: #000 !important;
-    color: #ffff00 !important;
+background: #000 !important;
+color: #ffff00 !important;
 }
-
 body.high-contrast a,
 body.high-contrast p,
 body.high-contrast h1,
@@ -658,33 +597,25 @@ body.high-contrast h2,
 body.high-contrast h3,
 body.high-contrast span,
 body.high-contrast li {
-    color: #ffff00 !important;
+color: #ffff00 !important;
 }
-
-
 /* ==========================================================
-   MÓVIL
-   ========================================================== */
-
+MÓVIL
+========================================================== */
 @media (max-width: 600px) {
-
-    footer.artmed-footer,
-    footer.wp-block-template-part {
-        padding: 30px 15px !important;
-    }
-
-    .artmed-accessibility-options {
-        flex-direction: column;
-        gap: 10px;
-    }
-
-    .artmed-accessibility-options button {
-        width: 100%;
-        max-width: 300px;
-    }
-
+footer.artmed-footer,
+footer.wp-block-template-part {
+padding: 30px 15px !important;
 }
-
+.artmed-accessibility-options {
+flex-direction: column;
+gap: 10px;
+}
+.artmed-accessibility-options button {
+width: 100%;
+max-width: 300px;
+}
+}
 
 
 
